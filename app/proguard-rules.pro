@@ -1,0 +1,2 @@
+-keep class com.pipcam.server.** { *; }
+-keepclassmembers class com.pipcam.server.** { *; }
